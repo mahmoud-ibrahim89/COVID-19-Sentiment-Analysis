@@ -1,0 +1,9 @@
+Corona_NLP_*.csv
+archive.zip
+*.pdf
+saved_models/
+evaluation_results/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
