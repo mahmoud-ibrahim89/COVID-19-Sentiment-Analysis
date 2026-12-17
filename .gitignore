@@ -2,7 +2,11 @@ Corona_NLP_*.csv
 archive.zip
 *.pdf
 saved_models/
-evaluation_results/
+distilbert_base/
+bert_data/
+saved_models.zip
+distilbert_sentiment_model.zip
+evaluation_results.zip
 __pycache__/
 .ipynb_checkpoints/
 .venv/
